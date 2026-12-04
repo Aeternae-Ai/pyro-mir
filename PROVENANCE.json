@@ -1,0 +1,13 @@
+{
+  "edition": "v1-reference-rc1",
+  "source_baseline": "37e520a3e67f61dec2294b0d9f04bd97b19fd362 (parent commit, extracted from working tree)",
+  "original_source_sha256": {
+    "modules/mir_core.py": "987ae6eb3e2868487f0225f22b5432c7a0bf327d2226070f259536bd87e8b823",
+    "modules/multi_identity_recurrence.py": "e49ac1740c74f6ab927be9c1f27ad7208ea6b08768ce562b4b76bdccfd7febf8",
+    "modules/mythos_identity_recurrence.py": "095b8dd9b1c47814984af674e0ed5b275bdc94377ab5a7bc6784c771f495dda5",
+    "modules/temporal_ownership.py": "ede5e41850efe86978c189d6d7bda6444b1b722f69c2e5f81c777eba4c32c846",
+    "nodes/ltx23_mir.py": "dddefcde32dbe281e3194ec15cc3bfc1b6030bdeb71d0b9ca3298fb79e14e424",
+    "nodes/ltx23_mir_dual.py": "d7d7a65271f43bd40b7840dfa77e75c00ae5a5b491c85834a5ac18b8376abbce"
+  },
+  "included_checkpoint_files": 0
+}

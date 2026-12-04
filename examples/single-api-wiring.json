@@ -1,0 +1,24 @@
+{
+  "note": "API-format wiring excerpt. Attach real MODEL, VAE and IMAGE outputs from the existing workflow.",
+  "prompt": {
+    "99": {
+      "class_type": "PyroMIRReferenceSingle",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "vae": [
+          "2",
+          0
+        ],
+        "clean_identity_references": [
+          "3",
+          0
+        ],
+        "mir_checkpoint": "initialized no-op",
+        "enabled": true
+      }
+    }
+  }
+}
